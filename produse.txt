@@ -1,0 +1,40 @@
+101|Laptop Dell XPS 15|2|8999.00|3|TechSupply|0722111222
+102|Laptop HP Pavilion|1|6500.00|2|TechSupply|0722111333
+103|Laptop Lenovo ThinkPad|15|7200.00|3|TechSupply|0722111444
+104|Monitor Samsung 27"|20|1200.00|5|DisplayPro|0733222333
+105|Monitor LG 32"|10|2100.00|3|DisplayPro|0733222444
+106|Mouse Wireless Logitech|50|150.00|10|PeripheralsRO|0744333444
+107|Tastatura Mecanica Razer|30|450.00|8|PeripheralsRO|0744333555
+108|Webcam Logitech C920|5|320.00|6|PeripheralsRO|0744333666
+109|Scaun Birou Ergonomic|18|550.00|4|OfficePlus|0755444555
+110|Masa Birou L-shape|8|1200.00|2|OfficePlus|0755444666
+111|Router TP-Link AX50|22|400.00|6|NetworkHub|0766555666
+112|Switch Cisco SG110|15|350.00|4|NetworkHub|0766555777
+113|SSD Samsung 1TB|40|450.00|10|StorageMax|0777666777
+114|HDD Seagate 2TB|35|300.00|8|StorageMax|0777666888
+115|RAM Corsair 16GB|50|280.00|12|StorageMax|0777666999
+116|GPU NVIDIA RTX 4070|12|3500.00|3|PowerParts|0788777888
+117|CPU Intel i7-13700K|10|2200.00|3|PowerParts|0788777999
+118|UPS APC 1500VA|7|800.00|2|PowerParts|0788777000
+119|Imprimanta HP LaserJet|11|1100.00|3|PrintWorld|0799888999
+120|Cartus Toner HP|60|250.00|15|PrintWorld|0799888000
+121|Casti Audio Sony WH-1000XM5|14|1500.00|4|AudioWorld|0711222333
+122|Microfon Blue Yeti|9|450.00|3|AudioWorld|0711222444
+123|Placa de Baza ASUS ROG|7|1200.00|2|PowerParts|0788777111
+124|Cooler CPU Noctua|16|350.00|5|PowerParts|0788777222
+125|Carcasa PC Phanteks|11|500.00|3|PowerParts|0788777333
+126|Surse EVGA 750W|8|400.00|2|PowerParts|0788777444
+127|SSD NVMe WD Blue 500GB|30|250.00|7|StorageMax|0777666000
+128|Monitor AOC 24"|22|800.00|6|DisplayPro|0733222555
+129|Mouse Gaming SteelSeries|18|300.00|5|PeripheralsRO|0744333777
+130|Tastatura Wireless Logitech|25|200.00|6|PeripheralsRO|0744333888
+131|Hub USB-C Anker|40|150.00|10|PeripheralsRO|0744333999
+132|KVM Switch StarTech|6|600.00|2|NetworkHub|0766555888
+133|Scaun Gaming SecretLab|5|2500.00|1|OfficePlus|0755444777
+134|Lampa Birou LED|50|100.00|15|OfficePlus|0755444888
+135|Organizator Birou|45|80.00|12|OfficePlus|0755444999
+136|Scanner Epson|4|700.00|1|PrintWorld|0799888111
+137|Paper A4 (set 5x500)|100|40.00|20|PrintWorld|0799888222
+138|Cartus Cerneala Epson|35|80.00|10|PrintWorld|0799888333
+139|Tableta Wacom One|7|1200.00|2|TechSupply|0722111555
+140|Tableta Graphica Huion|9|800.00|2|TechSupply|0722111666
